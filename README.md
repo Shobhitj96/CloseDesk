@@ -2,6 +2,8 @@
 
 **A month-end close assistant for Indian SMEs. AI drafts, rules verify, a human approves.**
 
+**Demo video:** https://www.youtube.com/watch?v=aPZX7L_9Hhg
+
 CloseDesk runs the November close of a synthetic Maharashtra company: GSTR-2B reconciliation, bank reconciliation, P&L variance analysis and TDS / MSME checks. An AI agent handles only what rules can't, and every AI output waits for human approval.
 
 ## Results on a dataset with 20 planted errors
@@ -16,7 +18,22 @@ CloseDesk runs the November close of a synthetic Maharashtra company: GSTR-2B re
 
 The same scores hold on a second dataset built from a different seed.
 
-**Read this before trusting 20 / 20.** The rules were written knowing which error *types* were planted. A perfect score shows the engine works as designed. It does not show it would score the same on a real client's messier data: invoices booked against the wrong supplier, partial credit notes, or two suppliers using one invoice number.
+### AI agent results (recorded run, replayable from `cache/`)
+
+| Check | Result |
+|---|---|
+| Unclear bank receipt matched to the right book entry | 1 / 1 |
+| Journal entries proposed (bank charges with GST, FD interest net of TDS, rent accrual, missing TDS) | 4, all balanced and equal to code-computed amounts |
+| Variance commentaries written from tool facts only | 5 |
+| Tool calls rejected by the safety checks | 0 of 17 |
+
+The agent says when the data can't explain a movement ("purchase team to confirm the driver") instead of inventing a cause, and flags the Rs 3.8 lakh repairs invoice for a capital-vs-revenue review.
+
+## Demo video
+
+[![CloseDesk demo video](https://img.youtube.com/vi/aPZX7L_9Hhg/hqdefault.jpg)](https://www.youtube.com/watch?v=aPZX7L_9Hhg)
+
+Watch on YouTube: https://www.youtube.com/watch?v=aPZX7L_9Hhg (chapters let you jump to each screen). The same video is in this repository as `Demo Video.mp4`.
 
 ## How it works
 
@@ -78,4 +95,4 @@ Close the app before running the agent: the database file can be opened by only 
 - Salary TDS is a flat 8% of payroll; no PF or ESIC.
 - GSTR-3B set-off is one entry; the head-wise order of set-off is not modelled.
 - UPI settlements carry no MDR fee.
-- The November budget is October actual +/- 5%.
+- The November budget is October actual +/- 5% (budget figures show paise; cosmetic).
