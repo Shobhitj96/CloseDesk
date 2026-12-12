@@ -1,0 +1,6 @@
+particulars,amount_rupees
+"Balance as per bank statement, 30 Nov 2026",27831509.96
+"Less: cheque issued, not presented - Advance to supplier by cheque",-236000.00
+"Add: debited by bank, not in books - Bank charges + GST",590.00
+"Less: credited by bank, not in books - INT PD ON FD 50231874 NET OF TDS",-45000.00
+"Balance as per books, 30 Nov 2026",27551099.96

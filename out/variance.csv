@@ -1,0 +1,12 @@
+account,oct_rupees,nov_rupees,budget_nov_rupees,change_vs_oct_rupees,change_vs_oct_pct,change_vs_budget_rupees,flag,flag_rule,flag_type,top_nov_entries,suggested_action
+Electricity,66853.0,69729.0,68190.06,2876.0,4.3,1538.94,,,,,
+Freight Inward,690092.0,738844.0,662488.32,48752.0,7.1,76355.68,,,,,
+Professional Fees,394758.0,430994.0,390810.42,36236.0,9.2,40183.58,,,,,
+Purchases - Packing Material,1772774.0,1964542.0,1790501.74,191768.0,10.8,174040.26,Yes,A: >=10% and >=Rs 50k,Increase,"20-Nov Patel Enterprises Ltd Rs 78,021; 15-Nov Desai Industries Ltd Rs 76,698; 11-Nov Gupta Chemicals Ltd Rs 76,550",
+Purchases - Raw Material,10718396.0,11431417.0,10289660.16,713021.0,6.7,1141756.84,Yes,B: >= 2% of revenue,Increase,"28-Nov Shakti Packaging LLP Rs 2,49,680; 07-Nov Mahalaxmi Enterprises Ltd Rs 2,49,146; 25-Nov Krishna Traders Pvt Ltd Rs 2,48,726",
+Rent,150000.0,0.0,144000.0,-150000.0,-100.0,-144000.0,Yes,A: >=10% and >=Rs 50k,Possible missed accrual,,"Nothing booked in Nov; Oct was Rs 1,50,000. Propose accrual: Dr Rent 1,50,000 / Cr Rent Payable (less TDS if applicable). Reviewer to confirm."
+Repairs & Maintenance,94622.0,479278.0,91783.34,384656.0,406.5,387494.66,Yes,A: >=10% and >=Rs 50k,Increase,"27-Nov Nair Packaging LLP Rs 3,80,000 (24x the Oct average entry); 05-Nov Ambika Polymers & Co Rs 21,615; 03-Nov Ambika Polymers & Co Rs 18,705",
+Salaries & Wages,1216402.0,1197124.0,1216402.0,-19278.0,-1.6,-19278.0,,,,,
+Sales - Domestic,34920367.0,32399891.0,34571163.33,-2520476.0,-7.2,-2171272.33,Yes,B: >= 2% of revenue,Decrease,"07-Nov Patel Corrugators Exports Rs 4,99,348; 17-Nov Patel Corrugators Exports Rs 4,90,833; 29-Nov Balaji Converters Retail Pvt Ltd Rs 4,85,462",
+Software Subscriptions,44062.0,45441.0,44062.0,1379.0,3.1,1379.0,,,,,
+Telephone & Internet,22763.0,11728.0,23218.26,-11035.0,-48.5,-11490.26,,,,,

@@ -1,0 +1,6 @@
+layer,check,correct,total,false_alarms
+Rules,GST reconciliation,9,9,0
+Rules,Bank reconciliation,5,5,0
+Rules,Variance,2,2,0
+Rules,Compliance (incl. 2 must-not-flag controls),4,4,0
+AI,Unclear bank receipt matched to the right entry,1,1,0

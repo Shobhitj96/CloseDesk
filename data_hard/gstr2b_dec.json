@@ -1,0 +1,32 @@
+{
+ "data": {
+  "gstin": "27KEMCU0791C1ZQ",
+  "rtnprd": "122026",
+  "gendt": "14-01-2027",
+  "docdata": {
+   "b2b": [
+    {
+     "ctin": "27VHACP9652F1ZA",
+     "trdnm": "Ganesh Packaging LLP",
+     "inv": [
+      {
+       "inum": "GPK/0079/26-27",
+       "dt": "02-11-2026",
+       "pos": "27",
+       "rev": "N",
+       "val": 237411.28,
+       "txval": 201196.0,
+       "igst": 0.0,
+       "cgst": 18107.64,
+       "sgst": 18107.64,
+       "cess": 0,
+       "itcavl": "Y",
+       "rsn": ""
+      }
+     ]
+    }
+   ],
+   "cdnr": []
+  }
+ }
+}

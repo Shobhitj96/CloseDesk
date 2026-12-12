@@ -1,0 +1,32 @@
+{
+ "data": {
+  "gstin": "27UDACX4506H1ZO",
+  "rtnprd": "122026",
+  "gendt": "14-01-2027",
+  "docdata": {
+   "b2b": [
+    {
+     "ctin": "27WVUCC9980U1Z7",
+     "trdnm": "Narmada Corrugators & Co",
+     "inv": [
+      {
+       "inum": "NCU/0058/26-27",
+       "dt": "21-11-2026",
+       "pos": "27",
+       "rev": "N",
+       "val": 123691.14,
+       "txval": 104823.0,
+       "igst": 0.0,
+       "cgst": 9434.07,
+       "sgst": 9434.07,
+       "cess": 0,
+       "itcavl": "Y",
+       "rsn": ""
+      }
+     ]
+    }
+   ],
+   "cdnr": []
+  }
+ }
+}

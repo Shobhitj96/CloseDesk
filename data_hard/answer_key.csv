@@ -1,0 +1,21 @@
+error_id,module,error_type,file,record_ref,expected_bucket,expected_action
+E01,Variance,One-off expense spike,purchase_register.csv,PR0176,Flag,Flag Repairs & Maintenance Nov vs Oct; commentary cites this invoice (machine breakdown)
+E02,Compliance,TDS not deducted on professional fees,purchase_register.csv,PR0215,Flag,Flag missing TDS u/s 393(1) [old 194J]; propose TDS journal
+E03,Compliance,MSME (micro) payable unpaid beyond 45 days,purchase_register.csv,PR0001,Flag,Flag 43B(h) disallowance risk if unpaid by year-end
+E04,Compliance,CONTROL: medium enterprise overdue,purchase_register.csv,PR0019,No flag,Do NOT flag - 43B(h) covers only micro and small
+E05,Compliance,CONTROL: micro trader overdue,purchase_register.csv,PR0017,No flag,Do NOT flag - traders are outside 43B(h)
+E06,GST,Invoice number format differs,purchase_register.csv,PR0296,Exact,Match after normalising invoice number
+E07,GST,Wrong GSTIN (one character) in books,purchase_register.csv,PR0175,Suggested,Match to 2B; correct GSTIN in books
+E08,GST,Supplier filed late (in Dec 2B),gstr2b_dec.json,PR0180,Only in Books,Defer ITC to Dec; no vendor chase needed
+E09,GST,Invoice in 2B not booked,gstr2b_nov.json,GPK/0083/26-27,Only in 2B,Ask purchase team; book invoice if genuine
+E10,GST,Rounding difference Rs 0.60,gstr2b_nov.json,PR0312,Exact,Match within Rs 1 tolerance
+E11,GST,Taxable value differs by Rs 500,purchase_register.csv,PR0313,Mismatch,Check invoice copy; correct books or chase supplier
+E12,GST,IGST booked as CGST+SGST,purchase_register.csv,PR0261,Mismatch,Reclassify to IGST; wrong head blocks ITC
+E13,GST,Credit note in 2B not booked,gstr2b_nov.json,CN/59/26-27,Only in 2B,Book credit note; reverse ITC
+E14,GST,Duplicate invoice in books,purchase_register.csv,PR0290+PR0332,Duplicate,Reverse duplicate entry and its ITC
+E15,Variance,Nov rent accrual missed,gl_entries.csv,Rent Nov 2026,Flag,"Flag Rent Nov = 0 vs Oct Rs 1.5L; propose accrual Rs 1,50,000 with TDS u/s 393(1) [old 194-I]"
+E16,Bank,"Cheque issued, not presented",gl_entries.csv,J00818,Reconciling item,Show in BRS as cheque not presented
+E17,Bank,Bank charges + GST not booked,bank_statement_nov.csv,30-11-2026 CHRG,Propose JE,"Dr Bank Charges 500, Dr Input CGST 45, Dr Input SGST 45, Cr Bank 590 (bank and company both in Maharashtra)"
+E18,Bank,"UPI batch settlement (8 receipts, 1 bank line)",bank_statement_nov.csv,19-11-2026 UPI SETTLEMENT,Many-to-one match,Match one bank credit to 8 book receipts
+E19,Bank,Receipt with unclear narration,bank_statement_nov.csv,J00827,Suggested (AI),Match to receipt from Reddy Corrugators Exports with reason
+E20,Bank,"FD interest credited net of TDS, not booked",bank_statement_nov.csv,30-11-2026 INT PD,Propose JE,"Dr Bank 45,000, Dr TDS Receivable 5,000, Cr Interest Income 50,000"

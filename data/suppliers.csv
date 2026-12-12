@@ -1,0 +1,41 @@
+supplier_id,name,gstin,state_code,state,category,expense_account,gst_rate,tds_section,msme_category,is_trader,payment_terms_days
+S001,Gupta Paper Pvt Ltd,27SNBCA1535G1ZU,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,30
+S002,Narmada Solutions Ltd,09HOSCI0106Y1ZM,09,Uttar Pradesh,raw_material,Purchases - Raw Material,18,,,N,30
+S003,Shakti Packaging LLP,27YKDCC6224D1ZS,27,Maharashtra,raw_material,Purchases - Raw Material,18,,micro,N,30
+S004,Gupta Converters Pvt Ltd,29MCRCJ5925S1ZV,29,Karnataka,raw_material,Purchases - Raw Material,18,,micro,N,30
+S005,Reddy Industries & Co,27CHDCM4554O1ZJ,27,Maharashtra,raw_material,Purchases - Raw Material,18,,micro,Y,30
+S006,Narmada Corrugators & Co,27WVUCC9980U1Z7,27,Maharashtra,raw_material,Purchases - Raw Material,18,,small,N,30
+S007,Mehta Enterprises & Co,24UWRCH5313Y1ZS,24,Gujarat,raw_material,Purchases - Raw Material,18,,small,N,30
+S008,Krishna Traders Pvt Ltd,07GSWCK3483U1ZZ,07,Delhi,raw_material,Purchases - Raw Material,18,,medium,N,60
+S009,Sai Traders LLP,33HXRCR4304X1ZZ,33,Tamil Nadu,raw_material,Purchases - Raw Material,18,,,N,60
+S010,Vardhman Packaging Ltd,27CYBCD2504U1ZX,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,30
+S011,Mahalaxmi Enterprises Ltd,27TOQCI9064A1Z0,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,30
+S012,Jain Corrugators & Co,07DJNCF7433A1Z5,07,Delhi,raw_material,Purchases - Raw Material,18,,,N,45
+S013,Kaveri Corrugators & Co,09UQTCG2504L1ZQ,09,Uttar Pradesh,raw_material,Purchases - Raw Material,18,,,N,30
+S014,Shree Plastics & Co,09PADCL5038H1Z1,09,Uttar Pradesh,raw_material,Purchases - Raw Material,18,,,N,30
+S015,Mahalaxmi Solutions Ltd,29CYRCY2060E1ZM,29,Karnataka,raw_material,Purchases - Raw Material,18,,,N,60
+S016,Rathi Plastics Ltd,27GRYCX3295W1ZE,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,45
+S017,Mehta Chemicals Ltd,07DHHCC5539A1ZG,07,Delhi,packing,Purchases - Packing Material,5,,,N,30
+S018,Mahalaxmi Solutions Pvt Ltd,27HCBCK1160Q1Z0,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,30
+S019,Agarwal Packaging Ltd,24HZPCZ6669G1ZZ,24,Gujarat,packing,Purchases - Packing Material,5,,,N,30
+S020,Patel Enterprises Ltd,07XBVCU1612B1ZS,07,Delhi,packing,Purchases - Packing Material,5,,,N,60
+S021,Vardhman Industries LLP,29ROECN3006I1ZA,29,Karnataka,packing,Purchases - Packing Material,5,,,N,60
+S022,Mehta Chemicals Pvt Ltd,29BURCA1528Y1ZB,29,Karnataka,packing,Purchases - Packing Material,5,,,N,30
+S023,Desai Industries Ltd,27BFMCA6396I1ZR,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,60
+S024,Gupta Chemicals Ltd,27EGJCG0958S1ZB,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,30
+S025,Kulkarni Converters LLP,27BQCCF1122T1ZH,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,30
+S026,Kaveri Plastics LLP,33STBCT1343N1ZT,33,Tamil Nadu,freight,Freight Inward,5,393(1) [old 194C],,N,45
+S027,Iyer Logistics LLP,27IMECV4915O1ZV,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,45
+S028,Joshi Plastics Pvt Ltd,27CRGCQ4345E1ZF,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,45
+S029,Siddhi Packaging Ltd,07RWJCT8666A1ZE,07,Delhi,freight,Freight Inward,5,393(1) [old 194C],,N,45
+S030,Sinha Packaging & Co,27DDXCR2546I1ZH,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,45
+S031,Balaji Industries & Co,27QPICB1512U1ZY,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,60
+S032,Balaji Packaging & Co,27FXOCR7007R1Z3,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,30
+S033,Sinha Solutions LLP,27RBLCS9052E1ZK,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,60
+S034,Ambika Polymers & Co,27GVHCV1684L1ZE,27,Maharashtra,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,60
+S035,Nair Packaging LLP,24NAFCX5442Z1ZW,24,Gujarat,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,60
+S036,Shakti Packaging Pvt Ltd,24MBPCH3269O1ZI,24,Gujarat,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,45
+S037,Vardhman Polymers LLP,24MKICC4573L1ZG,24,Gujarat,software,Software Subscriptions,18,,,N,60
+S038,Balaji Polymers Pvt Ltd,09IFSCI0626D1Z2,09,Uttar Pradesh,software,Software Subscriptions,18,,,N,60
+S039,Patel Plastics Pvt Ltd,07MSGCI0727W1ZI,07,Delhi,telecom,Telephone & Internet,18,,,N,60
+S040,Bansal Chemicals LLP,27LNCCV5409T1ZJ,27,Maharashtra,telecom,Telephone & Internet,18,,,N,45

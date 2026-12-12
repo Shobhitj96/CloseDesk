@@ -1,0 +1,41 @@
+supplier_id,name,gstin,state_code,state,category,expense_account,gst_rate,tds_section,msme_category,is_trader,payment_terms_days
+S001,Ambika Plastics Pvt Ltd,29QGBCC7104N1ZP,29,Karnataka,raw_material,Purchases - Raw Material,18,,,N,30
+S002,Patel Polymers Pvt Ltd,27HUUCS1013S1ZC,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,60
+S003,Agarwal Packaging & Co,29NERCD9353J1Z8,29,Karnataka,raw_material,Purchases - Raw Material,18,,micro,N,30
+S004,Shah Industries & Co,27DRWCC9246B1Z8,27,Maharashtra,raw_material,Purchases - Raw Material,18,,micro,N,30
+S005,Jain Logistics Ltd,33SOLCJ4070Z1Z9,33,Tamil Nadu,raw_material,Purchases - Raw Material,18,,micro,Y,30
+S006,Kulkarni Traders Ltd,29KXOCJ9977C1Z6,29,Karnataka,raw_material,Purchases - Raw Material,18,,small,N,30
+S007,Jain Logistics LLP,27PNBCV1271Y1ZA,27,Maharashtra,raw_material,Purchases - Raw Material,18,,small,N,30
+S008,Desai Plastics Ltd,09CCICP1064B1ZJ,09,Uttar Pradesh,raw_material,Purchases - Raw Material,18,,medium,N,45
+S009,Reddy Converters & Co,27WMVCL0369O1ZA,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,45
+S010,Om Industries & Co,33EXHCM6405P1ZR,33,Tamil Nadu,raw_material,Purchases - Raw Material,18,,,N,30
+S011,Agarwal Traders LLP,27NRICW6804L1ZH,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,60
+S012,Ganesh Packaging LLP,27VHACP9652F1ZA,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,45
+S013,Patel Chemicals & Co,27TSKCE8445T1Z0,27,Maharashtra,raw_material,Purchases - Raw Material,18,,,N,30
+S014,Krishna Enterprises Ltd,09MDPCU6560B1ZK,09,Uttar Pradesh,raw_material,Purchases - Raw Material,18,,,N,30
+S015,Ganesh Paper & Co,33TBDCA9286E1Z3,33,Tamil Nadu,raw_material,Purchases - Raw Material,18,,,N,30
+S016,Nair Industries Ltd,29EUICL9867L1Z6,29,Karnataka,raw_material,Purchases - Raw Material,18,,,N,60
+S017,Desai Converters Ltd,27PJCCE1674X1ZT,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,45
+S018,Iyer Packaging Pvt Ltd,27GQLCE8899A1Z1,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,45
+S019,Rathi Logistics LLP,07LYHCR8873Y1Z6,07,Delhi,packing,Purchases - Packing Material,5,,,N,45
+S020,Bansal Industries LLP,27MXZCH3275Q1ZR,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,60
+S021,Bansal Traders Ltd,29IGWCT5640O1ZO,29,Karnataka,packing,Purchases - Packing Material,5,,,N,45
+S022,Kaveri Industries Ltd,27GKGCP9998A1Z5,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,60
+S023,Shah Paper Pvt Ltd,27MZWCY3265P1ZD,27,Maharashtra,packing,Purchases - Packing Material,5,,,N,30
+S024,Mahalaxmi Solutions Ltd,07OMXCC2602F1ZM,07,Delhi,packing,Purchases - Packing Material,5,,,N,30
+S025,Sinha Converters LLP,27TTPCV5741E1ZE,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,30
+S026,Gupta Corrugators Pvt Ltd,27QXECN3191G1ZO,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,30
+S027,Rathi Industries & Co,27IRNCE0997X1Z1,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,45
+S028,Patel Chemicals LLP,09REQCQ0306O1Z9,09,Uttar Pradesh,freight,Freight Inward,5,393(1) [old 194C],,N,30
+S029,Bansal Packaging LLP,27EPTCX1971R1Z4,27,Maharashtra,freight,Freight Inward,5,393(1) [old 194C],,N,30
+S030,Agarwal Converters Pvt Ltd,09RBHCG4537B1Z8,09,Uttar Pradesh,professional,Professional Fees,18,393(1) [old 194J],,N,30
+S031,Shree Paper Ltd,27KTQCT8391G1Z8,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,45
+S032,Bansal Converters LLP,27WQICR3319O1ZD,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,30
+S033,Mehta Logistics Pvt Ltd,27VHNCC3484V1ZJ,27,Maharashtra,professional,Professional Fees,18,393(1) [old 194J],,N,45
+S034,Iyer Corrugators & Co,24EIECO3597X1ZQ,24,Gujarat,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,30
+S035,Reddy Industries LLP,24WNQCM5556N1ZD,24,Gujarat,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,30
+S036,Gupta Logistics Pvt Ltd,27KROCO0296M1ZI,27,Maharashtra,repairs,Repairs & Maintenance,18,393(1) [old 194C],,N,45
+S037,Mahalaxmi Paper LLP,09DCICI0648Y1ZA,09,Uttar Pradesh,software,Software Subscriptions,18,,,N,30
+S038,Nair Corrugators & Co,33MERCQ9348P1ZS,33,Tamil Nadu,software,Software Subscriptions,18,,,N,45
+S039,Bansal Solutions LLP,27NCICA1451Z1ZD,27,Maharashtra,telecom,Telephone & Internet,18,,,N,45
+S040,Mahalaxmi Traders Pvt Ltd,24OAKCR6844I1ZM,24,Gujarat,telecom,Telephone & Internet,18,,,N,30

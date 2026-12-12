@@ -1,0 +1,8 @@
+check,status,pr_id,supplier,invoice_no,amount_rupees,reason
+TDS not deducted,Flag,PR0206,Balaji Packaging & Co,BPD/0067/26-27,120000.0,"Supplier master: TDS u/s 393(1) [old 194J] applies; invoice booked with no TDS. Propose: Dr Balaji Packaging & Co 12,000 / Cr TDS Payable 12,000 (10% of taxable value). Deposit by 7th of next month to avoid interest."
+MSME 43B(h),"Checked, not flagged",PR0001,Reddy Industries & Co,RIF/0096/26-27,190016.58,"Unpaid 60 days, but supplier is registered as a trader: outside 43B(h)."
+MSME 43B(h),"Checked, not flagged",PR0003,Krishna Traders Pvt Ltd,KTN/0034/26-27,268374.48,"Unpaid 60 days, but supplier is a medium enterprise: outside 43B(h)."
+MSME 43B(h),Flag,PR0030,Gupta Converters Pvt Ltd,GCZ/0098/26-27,197423.44,"Micro enterprise, unpaid 53 days (> 45). Expense disallowed u/s 43B(h) if still unpaid at year-end; pay now."
+MSME 43B(h),"Checked, not flagged",PR0047,Krishna Traders Pvt Ltd,KTN/0035/26-27,108548.2,"Unpaid 51 days, but supplier is a medium enterprise: outside 43B(h)."
+MSME 43B(h),"Checked, not flagged",PR0061,Krishna Traders Pvt Ltd,KTN/0036/26-27,70707.96,"Unpaid 48 days, but supplier is a medium enterprise: outside 43B(h)."
+MSME 43B(h),"Checked, not flagged",PR0062,Krishna Traders Pvt Ltd,KTN/0037/26-27,230352.52,"Unpaid 48 days, but supplier is a medium enterprise: outside 43B(h)."
